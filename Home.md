@@ -1,10 +1,10 @@
 Welcome to the cyclingBooks wiki!
 
 # Biographies / Autobiographies
-* Canibal 
+* ![](http://pubimages.randomhouse.co.uk/getimage.aspx?class=books&size=custom&dpi=72&quality=90&type=jpg&width=100&id=1448146682-1)
 
 # Famous races
-* Etape by Richard Moore
+* ![](http://thetour.co.uk/images/news/etape_cover.jpg)
 * Monuments
 
 # Travel / Routes / Mountains
