@@ -6,4 +6,4 @@ Welcome to the cyclingBooks wiki!
 
 # [Travel / Routes / Mountains](https://github.com/nscooling/cyclingBooks/wiki/Travel---Routes---Mountains)
 
-# [Humour]()
+# [Humour](https://github.com/nscooling/cyclingBooks/wiki/Humour)
