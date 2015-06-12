@@ -2,10 +2,8 @@ Welcome to the cyclingBooks wiki!
 
 # [Biographies / Autobiographies](https://github.com/nscooling/cyclingBooks/wiki/Biographies---Autobiographies)
 
-
 # Famous races
-[<img src="http://richardmoore.co/wp-content/uploads/2011/05/1301-ETAPE_FC-250x393.jpg">](http://www.harpercollins.co.uk/9780007500109/etape)
-* Monuments
+
 
 # Travel / Routes / Mountains
 [<img src="http://cyclinguphill.com/wp-content/uploads/2014/03/100-greatest-cycling-climbs.jpg">](http://cyclinguphill.com/100-climbs/)
